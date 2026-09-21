@@ -1,0 +1,32 @@
+[project]
+name = "e-grade-journal"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Tokar Niko", email = "tokarevnikolai2006@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "aiosqlite==0.20.0",
+    "pydantic==2.10.3",
+    "pydantic-settings==2.7.0",
+    "pytest==8.3.4",
+    "pytest-asyncio==0.24.0",
+    "pytest-cov==6.0.0",
+    "python-dateutil==2.9.0",
+    "pywebview==5.3.2",
+    "sqlalchemy[asyncio]==2.0.36",
+]
+
+[project.scripts]
+e-grade-journal = "e_grade_journal:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "ruff>=0.16.8",
+]

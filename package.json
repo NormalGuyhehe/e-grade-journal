@@ -1,0 +1,17 @@
+{
+  "name": "ejo-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node esbuild.config.js",
+    "watch": "node esbuild.config.js --watch",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.4",
+    "happy-dom": "^17.4.4"
+  }
+}
